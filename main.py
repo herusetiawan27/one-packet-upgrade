@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: MIT
-"""Write the One Packet, One Genius Upgrade entry to /output/entry.txt."""
+"""Emit the final One Packet, One Genius Upgrade entry text to /output/entry.txt."""
 import os
 
 ENTRY = (
